@@ -56,7 +56,7 @@
 
 `compare-race` schickt einen Prompt an mehrere LLMs — **nacheinander** (die Stoppuhr: eine Spur nach der anderen, saubere Einzelmessung) oder **gleichzeitig** (das echte Rennen) — mit optionalen Wiederholungen je Modell, und sammelt jede Antwort als Artefakt ein. Das Urteil ist **modellmanuell** oder ein ausdrücklicher `--judge`-Aufruf: Das startende Modell liest die Spuren und füllt eine mehrdimensionale Rubrik (Qualität, Korrektheit, Vollständigkeit, Anweisungstreue, Latenz, Kosten). Die Stoppuhr ist nur ein Bild.
 
-Jeder Lauf trägt strikt die 6-Achsen-Identitätsdisziplin aus [`system-auditor`](https://github.com/ellmos-ai/system-auditor):
+Jeder Lauf trägt strikt die 6-Achsen-Identitätsdisziplin aus [`system-auditor`](https://github.com/open201miles/system-auditor):
 
 $$\text{Lauf-Identität} = \text{time} \cdot \text{prompt} \cdot \text{system} \cdot \text{model} \cdot \text{run} \cdot \text{variant}$$
 
@@ -332,14 +332,14 @@ Der evidenzbewusste Richter wurde unabhängig von Konzepten aus SentinelFleet im
 
 ```bash
 # Repository klonen
-git clone https://github.com/ellmos-ai/compare-race.git
+git clone https://github.com/open201miles/compare-race.git
 cd compare-race
 
 # Im Editable-Modus installieren (bezieht system-auditor via Git)
 pip install -e .
 
 # Optional: Ausführungsschicht installieren (erkannt, nicht zwingend)
-git clone https://github.com/ellmos-ai/coma && pip install -e coma
+git clone https://github.com/open201miles/coma && pip install -e coma
 ```
 
 ---
@@ -396,11 +396,11 @@ Vorgefertigte Rollen-Prompts für autonome Agenten:
 
 | Projekt | Rolle im Ökosystem | Schnittstelle zu `compare-race` | Repository-Link |
 |:---|:---|:---|:---|
-| **system-auditor** | Kanonische Prüfung & Identitätsdisziplin | Liest und verifiziert 6-Achsen-Front-Matter-Header | [ellmos-ai/system-auditor](https://github.com/ellmos-ai/system-auditor) |
+| **system-auditor** | Kanonische Prüfung & Identitätsdisziplin | Liest und verifiziert 6-Achsen-Front-Matter-Header | [open201miles/system-auditor](https://github.com/open201miles/system-auditor) |
 | **coma** | Multi-Provider-LLM CLI-Orchestrator | Führt sequentielle und parallele Spuren aus | [dev-bricks/coma](https://github.com/dev-bricks/coma) |
-| **clutch** | Modell-Katalog & Preisdatenbank | Liefert Preisangaben für Kostenschätzungen | [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) |
+| **clutch** | Modell-Katalog & Preisdatenbank | Liefert Preisangaben für Kostenschätzungen | [open201miles/clutch](https://github.com/open201miles/clutch) |
 | **swarm-ai** | Mechanischer Konsens über N Wiederholungen | Komplementär: Mechanische Übereinstimmung vs. qualitative Schiedsrichter | [ellmos-ai/swarm-ai](https://github.com/ellmos-ai/swarm-ai) |
-| **marblerun** | Sequentieller Multi-Agenten Kettenläufer | Koordiniert Handoff- und Prüfschleifen | [ellmos-ai/marblerun](https://github.com/ellmos-ai/marblerun) |
+| **marblerun** | Sequentieller Multi-Agenten Kettenläufer | Koordiniert Handoff- und Prüfschleifen | [open201miles/marblerun](https://github.com/open201miles/marblerun) |
 | **open-bricks** | Dachorganisation für Open-Source-Werkzeuge | Kanonisches Dach und Governance-Standards | [open-bricks](https://github.com/open-bricks) |
 
 ---
