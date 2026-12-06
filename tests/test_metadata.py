@@ -95,21 +95,21 @@ def test_pyproject_pep621_metadata():
 
     # URLs
     urls = project.get("urls", {})
-    assert urls.get("Homepage") == "https://github.com/ellmos-ai/compare-race"
-    assert urls.get("Repository") == "https://github.com/ellmos-ai/compare-race"
-    assert urls.get("Issues") == "https://github.com/ellmos-ai/compare-race/issues"
-    assert urls.get("Changelog") == "https://github.com/ellmos-ai/compare-race/blob/master/CHANGELOG.md"
-    assert urls.get("Contributing") == "https://github.com/ellmos-ai/compare-race/blob/master/CONTRIBUTING.md"
-    assert urls.get("Documentation") == "https://github.com/ellmos-ai/compare-race#readme"
-    assert urls.get("Security") == "https://github.com/ellmos-ai/compare-race/blob/master/SECURITY.md"
-    assert urls.get("Notice") == "https://github.com/ellmos-ai/compare-race/blob/master/NOTICE"
-    assert urls.get("Third-Party Licenses") == "https://github.com/ellmos-ai/compare-race/blob/master/THIRD_PARTY_LICENSES.md"
-    assert urls.get("Third-Party Licenses (Text)") == "https://github.com/ellmos-ai/compare-race/blob/master/THIRD_PARTY_LICENSES.txt"
-    assert urls.get("Plain-Text License") == "https://github.com/ellmos-ai/compare-race/blob/master/LICENSE"
-    assert urls.get("Marketing Log") == "https://github.com/ellmos-ai/compare-race/blob/master/MARKETING-LOG.txt"
+    assert urls.get("Homepage") == "https://github.com/open201miles/compare-race"
+    assert urls.get("Repository") == "https://github.com/open201miles/compare-race"
+    assert urls.get("Issues") == "https://github.com/open201miles/compare-race/issues"
+    assert urls.get("Changelog") == "https://github.com/open201miles/compare-race/blob/master/CHANGELOG.md"
+    assert urls.get("Contributing") == "https://github.com/open201miles/compare-race/blob/master/CONTRIBUTING.md"
+    assert urls.get("Documentation") == "https://github.com/open201miles/compare-race#readme"
+    assert urls.get("Security") == "https://github.com/open201miles/compare-race/blob/master/SECURITY.md"
+    assert urls.get("Notice") == "https://github.com/open201miles/compare-race/blob/master/NOTICE"
+    assert urls.get("Third-Party Licenses") == "https://github.com/open201miles/compare-race/blob/master/THIRD_PARTY_LICENSES.md"
+    assert urls.get("Third-Party Licenses (Text)") == "https://github.com/open201miles/compare-race/blob/master/THIRD_PARTY_LICENSES.txt"
+    assert urls.get("Plain-Text License") == "https://github.com/open201miles/compare-race/blob/master/LICENSE"
+    assert urls.get("Marketing Log") == "https://github.com/open201miles/compare-race/blob/master/MARKETING-LOG.txt"
     assert urls.get("Parent Organization") == "https://github.com/ellmos-ai"
     assert urls.get("Umbrella Ecosystem") == "https://github.com/open-bricks"
-    assert urls.get("LLM Context") == "https://github.com/ellmos-ai/compare-race/blob/master/llms.txt"
+    assert urls.get("LLM Context") == "https://github.com/open201miles/compare-race/blob/master/llms.txt"
 
     # Optional test dependencies
     opt_deps = project.get("optional-dependencies", {})
@@ -421,7 +421,7 @@ def test_gitignore_multihost_and_lock_guards():
 def test_pyproject_pep621_hardening_urls_and_pytest():
     """Contract test: Ensure pyproject.toml includes Notice URL and pytest hardening."""
     content = _read_text("pyproject.toml")
-    assert 'Notice = "https://github.com/ellmos-ai/compare-race/blob/master/NOTICE"' in content
+    assert 'Notice = "https://github.com/open201miles/compare-race/blob/master/NOTICE"' in content
     assert 'minversion = "7.0"' in content
     assert "norecursedirs" in content
 

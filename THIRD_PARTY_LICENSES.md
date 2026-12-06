@@ -1,6 +1,6 @@
 # Third-Party Licenses & Transparency Notice (Level 1 SBOM)
 
-> **Project:** `ellmos-ai/compare-race`<br>
+> **Project:** `open201miles/compare-race`<br>
 > **Audited:** 2026-10-04 (Re-Audited; Baseline 2026-09-29)<br>
 > **Repository License:** [MIT License](LICENSE)<br>
 > **Repository Attribution Notice:** [NOTICE](NOTICE)<br>
@@ -21,7 +21,7 @@ All direct, optional, and development dependencies utilized across `compare-race
 |:---|:---|:---|:---|
 | `INV-LOCAL-01` | **100% Offline / Zero-Egress** | Pure local subprocess benchmarking, zero outbound telemetry, zero tracking | [PSFL-2.0](https://docs.python.org/3/license.html) |
 | `INV-SEC-02` | **Non-Elevation (`RunAsInvoker`)** | Unprivileged execution without requiring root or administrator elevation | [MIT](LICENSE) |
-| `INV-AXIS-03` | **Six-Axis Attribution Discipline** | Strict identity tuple: `time · prompt · system · model · run · variant` | [MIT](https://github.com/ellmos-ai/system-auditor) |
+| `INV-AXIS-03` | **Six-Axis Attribution Discipline** | Strict identity tuple: `time · prompt · system · model · run · variant` | [MIT](https://github.com/open201miles/system-auditor) |
 | `INV-JUDGE-04` | **Evidence-Aware Fail-Closed Judge** | Only real live-executed or model-manually recorded evidence admitted | [MIT](LICENSE) |
 | `INV-ISOL-05` | **Safe Process & Workspace Isolation** | `lane_workdir` sandboxing isolates child cwd and safely restores context | [PSFL-2.0](https://docs.python.org/3/license.html) |
 | `INV-FAIL-06` | **Transparent Lane Accounting** | Failed lanes explicitly recorded (`ok: false`) with error details, never dropped | [MIT](LICENSE) |
@@ -45,7 +45,7 @@ All direct, optional, and development dependencies utilized across `compare-race
 | Package | Role / Functional Scope | License | Project Repository / Upstream |
 |:---|:---|:---|:---|
 | **Python Standard Library** | Core CLI runner, process timing, token hashing, JSON configuration parsing, filesystem manipulation | [PSFL-2.0](https://docs.python.org/3/license.html) | [python/cpython](https://github.com/python/cpython) |
-| **system-auditor** | Front-matter parser contract and canonical execution identity discipline | [MIT](https://github.com/ellmos-ai/system-auditor/blob/main/LICENSE) | [ellmos-ai/system-auditor](https://github.com/ellmos-ai/system-auditor) |
+| **system-auditor** | Front-matter parser contract and canonical execution identity discipline | [MIT](https://github.com/open201miles/system-auditor/blob/main/LICENSE) | [open201miles/system-auditor](https://github.com/open201miles/system-auditor) |
 
 ---
 
