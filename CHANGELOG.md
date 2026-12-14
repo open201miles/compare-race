@@ -7,6 +7,7 @@ Versionierung nach [SemVer](https://semver.org/lang/de/).
 
 ### Behoben
 
+- Sicherheitskontakt: `SECURITY.md` verweist nicht mehr auf nicht erreichbare E-Mail-Adressen. Gemeldet wird über das GitHub-Meldeformular; ist es nicht aktiviert, über eine detailfreie Kontaktanfrage als Issue. Die Reaktionszeiten (48 Stunden, 5 Werktage) sind Bemühenszusagen, keine vertragliche Garantie. Vertragstest in `tests/test_metadata.py` angepasst.
 - Paketmetadaten aus dem bestehenden Fix #2 übernommen: SPDX-Ausdruck `MIT`,
   passendes setuptools-Minimum 77 und kein veralteter Lizenzklassifikator.
 - Begrüßungsworkflow auf die tatsächlichen Inputnamen von

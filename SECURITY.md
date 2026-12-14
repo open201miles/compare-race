@@ -30,10 +30,12 @@
 
 If you discover a security vulnerability in `compare-race`, please report it privately:
 
-1. **GitHub Security Advisory (Preferred):** Open a private advisory at [open201miles/compare-race Security Advisories](https://github.com/open201miles/compare-race/security/advisories).
-2. **Email Contacts:** Send details to `security@open-bricks.org` and `security@ellmos.ai` (CC: `lukas@open-bricks.org`, `support@lukasgeiger.com`).
+1. **GitHub Security Advisory (Preferred):** [Report a vulnerability](https://github.com/open201miles/compare-race/security/advisories/new) on the Security tab of this repository.
+2. **Fallback if that link shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/compare-race/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
 
-**Service Level Agreement (SLA):**
+There is currently no monitored security mailbox; please do not report by e-mail.
+
+**Response targets** (best-effort maintainer targets, not a contractual guarantee):
 - **Acknowledgment:** Within 48 hours.
 - **Triage & Status Assessment:** Within 5 business days.
 - **Remediation & Release Coordination:** As rapidly as verified testing permits.
@@ -63,10 +65,12 @@ Please do not disclose potential vulnerabilities publicly in issues or pull requ
 
 Wenn Sie eine Sicherheitslücke entdecken, melden Sie diese bitte vertraulich:
 
-1. **GitHub Security Advisory (Bevorzugt):** Erstellen Sie einen privaten Bericht unter [open201miles/compare-race Security Advisories](https://github.com/open201miles/compare-race/security/advisories).
-2. **E-Mail-Kontakt:** Senden Sie Ihren Bericht an `security@open-bricks.org` und `security@ellmos.ai` (CC: `lukas@open-bricks.org`, `support@lukasgeiger.com`).
+1. **GitHub Security Advisory (Bevorzugt):** [Sicherheitslücke melden](https://github.com/open201miles/compare-race/security/advisories/new) im Security-Tab dieses Repositories.
+2. **Ausweichweg, falls der Link kein Meldeformular zeigt** (private Meldungen sind für dieses Repository nicht aktiviert): Eröffnen Sie eine [detailfreie Kontaktanfrage](https://github.com/open201miles/compare-race/issues/new?title=Security%20contact%20request), die nur die Worte "Security contact request" enthält - keine Details zur Lücke, keine Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen privaten Kanal.
 
-**Verbindliche Reaktionsfristen:**
+Derzeit gibt es kein überwachtes Security-Postfach; bitte nicht per E-Mail melden.
+
+**Reaktionsziele** (Bemühenszusagen der Maintainer, keine vertragliche Garantie):
 - **Eingangsbestätigung:** Innerhalb von 48 Stunden.
 - **Ersteinschätzung (Triage):** Innerhalb von 5 Werktagen.
 - **Behebung:** Nach erfolgreicher Verifikation in der Testsuite.

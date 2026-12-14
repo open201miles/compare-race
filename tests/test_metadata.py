@@ -144,8 +144,14 @@ def test_security_policy_present_and_sla():
     content = _read_text("SECURITY.md")
     assert "48 hours" in content or "48 Stunden" in content
     assert "5 business days" in content or "5 Werktagen" in content
-    assert "security@open-bricks.org" in content
-    assert "security@ellmos.ai" in content
+    repo = "https://github.com/open201miles/compare-race"
+    # once per language section (EN + DE)
+    assert content.count(f"{repo}/security/advisories/new") == 2
+    assert content.count(f"{repo}/issues/new?title=Security%20contact%20request") == 2
+    assert "no monitored security mailbox" in content
+    assert "best-effort" in content
+    for dead in ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"):
+        assert dead not in content
 
 
 def test_readme_bilingual_parity():
