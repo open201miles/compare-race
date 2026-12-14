@@ -1,6 +1,6 @@
 compare-race - Level 1 Software Bill of Materials (SBOM)
 =============================================================================
-Repository: https://github.com/ellmos-ai/compare-race
+Repository: https://github.com/open201miles/compare-race
 Version: 0.7.2 (Frozen per T-20260920-167562623)
 Audit & Verification Date: 2026-10-04 (Re-Audited; Baseline 2026-09-29)
 Author & Maintainer: Lukas Geiger (ellmos-ai / open-bricks)
@@ -56,7 +56,7 @@ The following 10 invariants define the formal operational contract of compare-ra
 
 Package: system-auditor
   License: MIT License
-  Upstream: https://github.com/ellmos-ai/system-auditor
+  Upstream: https://github.com/open201miles/system-auditor
   Purpose: Front-matter parser contract and canonical execution identity discipline.
 
 

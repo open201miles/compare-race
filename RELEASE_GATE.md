@@ -49,7 +49,7 @@
 - Language decision (binding rule 4): core docs bilingual DE/EN (README, role
   prompt); CHANGELOG/TODO deliberately German as internal work journal —
   recorded in `TODO.md` STATUS table.
-- Hard dependency `system-auditor` is public (github.com/ellmos-ai/system-auditor);
+- Hard dependency `system-auditor` is public (github.com/open201miles/system-auditor);
   COMA is detected, never assumed.
 - Verified by a real race before release: codex + gemini (agy), sequential,
   both lanes green, model-manual verdict filed.

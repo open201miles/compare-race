@@ -56,7 +56,7 @@
 
 `compare-race` fans one prompt out to several LLMs — **sequentially** (the stopwatch: one lane at a time, clean per-lane timing) or **in parallel** (the true race) — with optional repetitions per model, and collects every answer as an artefact. The verdict is either **model-manual** or an explicit `--judge` call: the starting model reads the sibling outputs and fills a multi-dimensional rubric (quality, correctness, completeness, instruction fidelity, latency, cost). The stopwatch is only one picture.
 
-Every run strictly carries the six-axis identity discipline reused from [`system-auditor`](https://github.com/ellmos-ai/system-auditor):
+Every run strictly carries the six-axis identity discipline reused from [`system-auditor`](https://github.com/open201miles/system-auditor):
 
 $$\text{Run Identity} = \text{time} \cdot \text{prompt} \cdot \text{system} \cdot \text{model} \cdot \text{run} \cdot \text{variant}$$
 
@@ -332,14 +332,14 @@ The evidence-aware judge was independently implemented from concepts observed in
 
 ```bash
 # Clone the repository
-git clone https://github.com/ellmos-ai/compare-race.git
+git clone https://github.com/open201miles/compare-race.git
 cd compare-race
 
 # Install in editable mode (pulls system-auditor from GitHub)
 pip install -e .
 
 # Optional: Install execution layer (detected, never assumed)
-git clone https://github.com/ellmos-ai/coma && pip install -e coma
+git clone https://github.com/open201miles/coma && pip install -e coma
 ```
 
 ---
@@ -396,11 +396,11 @@ Predefined role prompts for autonomous agents:
 
 | Project | Role in Ecosystem | Integration with `compare-race` | Repository Link |
 |:---|:---|:---|:---|
-| **system-auditor** | Canonical auditing & identity discipline | Parses 6-axis front-matter run headers | [ellmos-ai/system-auditor](https://github.com/ellmos-ai/system-auditor) |
+| **system-auditor** | Canonical auditing & identity discipline | Parses 6-axis front-matter run headers | [open201miles/system-auditor](https://github.com/open201miles/system-auditor) |
 | **coma** | Multi-provider LLM CLI orchestrator | Dispatches sequential and parallel model lanes | [dev-bricks/coma](https://github.com/dev-bricks/coma) |
-| **clutch** | Model catalog & pricing database | Supplies model rate lookups for cost estimation | [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) |
+| **clutch** | Model catalog & pricing database | Supplies model rate lookups for cost estimation | [open201miles/clutch](https://github.com/open201miles/clutch) |
 | **swarm-ai** | N-repeat mechanical consensus engine | Complementary: mechanical consensus vs. qualitative judging | [ellmos-ai/swarm-ai](https://github.com/ellmos-ai/swarm-ai) |
-| **marblerun** | Sequential multi-agent chain runner | Orchestrates worker-reviewer-controller loops | [ellmos-ai/marblerun](https://github.com/ellmos-ai/marblerun) |
+| **marblerun** | Sequential multi-agent chain runner | Orchestrates worker-reviewer-controller loops | [open201miles/marblerun](https://github.com/open201miles/marblerun) |
 | **open-bricks** | Umbrella open-source developer tools | Canonical organizational umbrella and standard policies | [open-bricks](https://github.com/open-bricks) |
 
 ---

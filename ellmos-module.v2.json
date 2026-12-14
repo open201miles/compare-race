@@ -22,6 +22,9 @@
     "cli",
     "workflow"
   ],
+  "ui": {
+    "agent_only": true
+  },
   "state": {
     "ownership": "external",
     "location": "project"
@@ -38,7 +41,22 @@
   "source_of_truth": {
     "type": "local-directory",
     "path": ".",
-    "repository": "https://github.com/ellmos-ai/compare-race"
+    "repository": "https://github.com/open201miles/compare-race"
   },
-  "adapters": []
+  "adapters": [],
+  "roles": [
+    {
+      "id": "race-starter",
+      "label": "RACE-STARTER",
+      "prompt": "prompts/RACE-STARTER.en.md",
+      "request": "Start as RACE-STARTER. Initialize, orchestrate, and evaluate multi-candidate comparison races.",
+      "modes": [],
+      "providers": [
+        "claude",
+        "codex",
+        "agy",
+        "kimi"
+      ]
+    }
+  ]
 }

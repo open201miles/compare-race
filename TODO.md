@@ -19,7 +19,7 @@ Stand: 2026-09-10 · Version 0.7.0
       + Registry-Binding; Quell-Commit 0baeb7f, Projektion byte-verifiziert.
 - [x] Pointer-Skill DE+EN in der Skill-Bibliothek (Quality 4.8/5), deployed.
 - [x] OneDrive-Spiegel + Katalog (55 Module) + Remote/Publish: Final Gate 10/10,
-      https://github.com/ellmos-ai/compare-race (public, Tag v0.1.0).
+      https://github.com/open201miles/compare-race (public, Tag v0.1.0).
 
 ## Offen — Anschlüsse (Nutzerideen 2026-08-16)
 
@@ -30,7 +30,7 @@ Stand: 2026-09-10 · Version 0.7.0
       Twin-Modus (WARUM gewinnt eine Variante — nicht nur WELCHE). Transferbericht
       im Donor-Projekt: `_transfer/TRANSFERBERICHT_COMPARE_RACE_ANSCHLUSS_2026-08-16.md`.
       **Kopplung überholt (Nutzer-Revision, gleicher Tag):** prompt-listener wurde
-      als Fork-Master-Template bereits ausgekapselt (github.com/ellmos-ai/prompt-listener);
+      als Fork-Master-Template bereits ausgekapselt (github.com/open201miles/prompt-listener);
       der Adapter zielt jetzt auf das veröffentlichte Repo.
 - [x] **Kant-Olympiade GEBAUT** (`olympiads/kantische-vernunft/`, 2026-08-16): 8
       Disziplinen (D1–D7 = die sieben Dimensionen des kantischen Tests aus „Mensch

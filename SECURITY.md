@@ -30,7 +30,7 @@
 
 If you discover a security vulnerability in `compare-race`, please report it privately:
 
-1. **GitHub Security Advisory (Preferred):** Open a private advisory at [ellmos-ai/compare-race Security Advisories](https://github.com/ellmos-ai/compare-race/security/advisories).
+1. **GitHub Security Advisory (Preferred):** Open a private advisory at [open201miles/compare-race Security Advisories](https://github.com/open201miles/compare-race/security/advisories).
 2. **Email Contacts:** Send details to `security@open-bricks.org` and `security@ellmos.ai` (CC: `lukas@open-bricks.org`, `support@lukasgeiger.com`).
 
 **Service Level Agreement (SLA):**
@@ -63,7 +63,7 @@ Please do not disclose potential vulnerabilities publicly in issues or pull requ
 
 Wenn Sie eine Sicherheitslücke entdecken, melden Sie diese bitte vertraulich:
 
-1. **GitHub Security Advisory (Bevorzugt):** Erstellen Sie einen privaten Bericht unter [ellmos-ai/compare-race Security Advisories](https://github.com/ellmos-ai/compare-race/security/advisories).
+1. **GitHub Security Advisory (Bevorzugt):** Erstellen Sie einen privaten Bericht unter [open201miles/compare-race Security Advisories](https://github.com/open201miles/compare-race/security/advisories).
 2. **E-Mail-Kontakt:** Senden Sie Ihren Bericht an `security@open-bricks.org` und `security@ellmos.ai` (CC: `lukas@open-bricks.org`, `support@lukasgeiger.com`).
 
 **Verbindliche Reaktionsfristen:**

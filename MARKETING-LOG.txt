@@ -1,7 +1,7 @@
 # MARKETING-LOG: compare-race
 Date: 2026-09-11
 Operator: Antigravity / Gemini (via GITHUBBOT Pfad B)
-Target Repo: ellmos-ai/compare-race
+Target Repo: open201miles/compare-race
 Canonical Path: C:\_Local_DEV\repos\compare-race
 Version: 0.7.0
 
@@ -209,7 +209,7 @@ Version: 0.7.2 (Frozen per T-20260920-167562623)
 ================================================================================
 Date: 2026-09-29
 Operator: Antigravity / Gemini (via GITHUBBOT Pfad B)
-Target Repo: ellmos-ai/compare-race
+Target Repo: open201miles/compare-race
 Version: 0.7.2 (Frozen per T-20260920-167562623)
 
 [x] 20-Topic & Keyword Sättigung (PEP 621 Standard):
@@ -244,7 +244,7 @@ Version: 0.7.2 (Frozen per T-20260920-167562623)
 ================================================================================
 Date: 2026-10-01
 Operator: Antigravity / Gemini (via GITHUBBOT Pfad A)
-Target Repo: ellmos-ai/compare-race
+Target Repo: open201miles/compare-race
 Version: 0.7.2 (Frozen per T-20260920-167562623)
 
 [x] CI Lifecycle & Contributor Onboarding Hardening (.github/workflows/ & .github/):
@@ -288,7 +288,7 @@ Version: 0.7.2 (Frozen per T-20260920-167562623)
 ================================================================================
 Date: 2026-10-04
 Operator: Antigravity / Gemini (via GITHUBBOT Pfad B)
-Target Repo: ellmos-ai/compare-race
+Target Repo: open201miles/compare-race
 Version: 0.7.2 (Frozen per T-20260920-167562623)
 
 [x] 4-View Architectural Topology Projection (README.md & README_de.md):
