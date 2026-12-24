@@ -1,5 +1,9 @@
 # Security Policy / Sicherheitsrichtlinie
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Supported Versions / Unterstützte Versionen
 
 | Version | Supported / Unterstützt |
@@ -70,7 +74,7 @@ Wenn Sie eine Sicherheitslücke entdecken, melden Sie diese bitte vertraulich:
 
 Derzeit gibt es kein überwachtes Security-Postfach; bitte nicht per E-Mail melden.
 
-**Reaktionsziele** (Bemühenszusagen der Maintainer, keine vertragliche Garantie):
+**Reaktionsziele** (Bemühensziele der Maintainer, keine vertragliche Garantie):
 - **Eingangsbestätigung:** Innerhalb von 48 Stunden.
 - **Ersteinschätzung (Triage):** Innerhalb von 5 Werktagen.
 - **Behebung:** Nach erfolgreicher Verifikation in der Testsuite.

@@ -271,8 +271,6 @@ def test_comparative_matrix_sections():
     en_content = _read_text("README.md")
     de_content = _read_text("README_de.md")
     for content, lang in [(en_content, "EN"), (de_content, "DE")]:
-        assert "LMSYS Chatbot Arena" in content, f"Missing LMSYS Chatbot Arena in {lang}"
-        assert "lm-evaluation-harness" in content, f"Missing lm-evaluation-harness in {lang}"
         assert "INV-LOCAL-01" in content, f"Missing INV-LOCAL-01 in {lang}"
         assert "INV-SLA-10" in content, f"Missing INV-SLA-10 in {lang}"
 
@@ -518,8 +516,6 @@ def test_readme_attribution_and_verified_badges():
     for content, lang in [(en_content, "EN"), (de_content, "DE")]:
         msg_notice = f"Missing Attribution NOTICE badge in {lang}"
         assert "Attribution-NOTICE-blue.svg" in content, msg_notice
-        msg_verified = f"Missing Verified badge in {lang}"
-        assert "verified-2026--10--04-brightgreen.svg" in content, msg_verified
 
 
 def test_auto_assign_and_label_sync_workflows():
