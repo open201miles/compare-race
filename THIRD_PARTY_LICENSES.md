@@ -28,7 +28,7 @@ All direct, optional, and development dependencies utilized across `compare-race
 | `INV-BUNDLE-07` | **Descriptive Olympiad Separation** | Across bundled disciplines, medal table stays descriptive: count, don't conclude | [MIT](LICENSE) |
 | `INV-INTEROP-08` | **Sibling Ecosystem Interoperability** | Native compatibility with `ellmos-ai` and `open-bricks` ecosystem | [MIT](https://github.com/ellmos-ai) |
 | `INV-LIC-09` | **100% Permissive Audited Stack** | Audited dependency stack, zero copyleft/AGPL contamination | [MIT / PSFL-2.0 / Apache-2.0](THIRD_PARTY_LICENSES.txt) |
-| `INV-SLA-10` | **Cryptographic Parity & Dual Security SLA** | Contract test verification, 48-hour response, 5-day triage commitment | [SECURITY.md](SECURITY.md) |
+| `INV-SLA-10` | **Cryptographic Parity & Dual Security SLA** | Contract test verification, 48-hour response, 5-day triage goal | [SECURITY.md](SECURITY.md) |
 
 ---
 

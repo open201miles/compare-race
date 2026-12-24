@@ -4,17 +4,11 @@
 # compare-race
 
 [![Version](https://img.shields.io/badge/version-0.7.2-blue.svg)](pyproject.toml)
-[![Verified: 2026-10-04](https://img.shields.io/badge/verified-2026--10--04-brightgreen.svg)](CHANGELOG.md)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/tests-69%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
-[![Privacy: 100% Zero-Egress](https://img.shields.io/badge/privacy-100%25%20Zero--Egress-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Security: RunAsInvoker](https://img.shields.io/badge/security-RunAsInvoker-blue.svg)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/security-48h%20SLA%20%7C%205d%20triage-blue.svg)](SECURITY.md)
-[![Third-Party: Audited](https://img.shields.io/badge/third--party-audited%20%7C%20100%25%20permissive-green.svg)](THIRD_PARTY_LICENSES.md)
 [![Marketing Log](https://img.shields.io/badge/marketing-active%20%7C%20logged-orange.svg)](MARKETING-LOG.txt)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Organization: ellmos-ai](https://img.shields.io/badge/org-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
@@ -34,7 +28,7 @@
 2. [Visual Architecture Topology & Decoupled Layers](#system-architecture)
 3. [End-to-End Race Execution & Starter-Judge Lifecycle](#end-to-end-race-lifecycle)
 4. [Target Personas & High-Intent SEO Queries](#target-personas--discoverability-queries)
-5. [Comparative Matrix vs. Alternatives](#comparative-matrix--alternatives)
+5. [At a glance](#comparative-matrix--alternatives)
 6. [Governance & Runtime Invariants Matrix](#governance--runtime-invariants-matrix)
 7. [Race, Twin & Olympiad Modes](#race-twin--olympiad-modes)
 8. [Kantian Reason Olympiad](#kantian-reason-olympiad)
@@ -236,32 +230,23 @@ sequenceDiagram
   - *Need:* 100% offline evaluation, zero telemetry egress, permissive licensing, unprivileged process execution, and guaranteed confidentiality.
   - *Solution:* 100% Local-First / Zero-Egress (`INV-LOCAL-01`), unprivileged `RunAsInvoker` operation (`INV-SEC-02`), 100% permissive dependencies (MIT / PSFL-2.0 audited in `THIRD_PARTY_LICENSES.md`), dual security response SLAs (48h acknowledgment, 5-day triage).
 
-### High-Intent Search Queries (Bilingual EN & DE)
-
-| Intent Scope | English (EN) Search Queries | German (DE) Suchbegriffe |
-|:---|:---|:---|
-| **Benchmarking & Race** | `llm race benchmark python`, `same prompt multi model comparison`, `head to head llm stopwatch` | `LLM Modellvergleich Benchmark Python`, `gleicher Prompt mehrere Modelle`, `Stoppuhr und echtes Rennen fuer Sprachmodelle` |
-| **Judging & Rubrics** | `llm judge evaluation rubric`, `evidence-aware llm judge refusal`, `multi-dimensional llm scoring` | `LLM Schiedsrichter Evaluierung`, `Evidenzbewusste LLM Schiedsrichterpruefung`, `qualitative Beurteilung Sprachmodelle` |
-| **Causal Twin & Olympiad** | `twin prompt comparison causal evaluation`, `kantian reason llm olympiad`, `prompt engineering ablation` | `Twin-Modus Promptvergleich kausal`, `Kantische Vernunft Olympiade`, `systematische Prompt-Variation` |
-| **Privacy & Security** | `local-first model benchmark zero-egress`, `offline llm evaluation tool`, `runasinvoker python benchmark` | `lokales Modell-Benchmarking Zero-Egress`, `offline Sprachmodell Evaluierung`, `unbevollmaechtigter Benchmark-Lauf` |
-
 ---
 
 <a id="comparative-matrix--alternatives"></a><a id="comparative-matrix-vs-alternatives"></a>
-## 5. Comparative Matrix vs. Alternatives
+## 5. At a glance
 
-| Technical Dimension | Invariant Mapping | compare-race | LMSYS Chatbot Arena | lm-evaluation-harness | Ad-Hoc Python Scripts |
-|:---|:---|:---|:---|:---|:---|
-| **Execution Privacy** | `INV-LOCAL-01` | **100% Local-First / Zero-Egress** | Cloud API / Public Web | Local API calls | Ad-hoc / Unaudited |
-| **Process Elevation** | `INV-SEC-02` | **Unprivileged RunAsInvoker** | Cloud Hosted | Unprivileged | Often unverified |
-| **Causal Attribution** | `INV-AXIS-03` | **Strict 6-Axis Discipline** | Blended aggregate scores | Fixed metric scores | Confounded axes |
-| **Evidence Validation** | `INV-JUDGE-04` | **Fail-Closed Admission / Refusal** | Opaque prompt logs | N/A | None / Ad-hoc |
-| **Workspace Isolation** | `INV-ISOL-05` | **Dedicated `lane_workdir` sandbox** | Containerised Cloud | In-process execution | Working directory collision |
-| **Lane Transparency** | `INV-FAIL-06` | **Explicit `ok: false` accounting** | Hidden timeouts | Silent failure / retry | Uncaught exceptions |
-| **Test Bundling** | `INV-BUNDLE-07` | **Olympiad (Count, don't conclude)** | N/A | Benchmark tasks suite | Not supported |
-| **Sibling Interoperability** | `INV-INTEROP-08` | **Native `ellmos-ai` adapters** | Proprietary platform | Standalone framework | Fragile glue code |
-| **License Compliance** | `INV-LIC-09` | **100% Permissive (MIT / PSFL-2.0)** | Proprietary / Web platform | Apache-2.0 | Unlicensed |
-| **Security SLA** | `INV-SLA-10` | **48h Acknowledgment / 5d Triage** | Cloud ToS | Community Best-Effort | None |
+| Technical Dimension | Invariant Mapping | compare-race |
+|:---|:---|:---|
+| **Execution Privacy** | `INV-LOCAL-01` | **100% Local-First / Zero-Egress** |
+| **Process Elevation** | `INV-SEC-02` | **Unprivileged RunAsInvoker** |
+| **Causal Attribution** | `INV-AXIS-03` | **Strict 6-Axis Discipline** |
+| **Evidence Validation** | `INV-JUDGE-04` | **Fail-Closed Admission / Refusal** |
+| **Workspace Isolation** | `INV-ISOL-05` | **Dedicated `lane_workdir` sandbox** |
+| **Lane Transparency** | `INV-FAIL-06` | **Explicit `ok: false` accounting** |
+| **Test Bundling** | `INV-BUNDLE-07` | **Olympiad (Count, don't conclude)** |
+| **Sibling Interoperability** | `INV-INTEROP-08` | **Native `ellmos-ai` adapters** |
+| **License Compliance** | `INV-LIC-09` | **100% Permissive (MIT / PSFL-2.0)** |
+| **Security SLA** | `INV-SLA-10` | **48h Acknowledgment / 5d Triage** |
 
 ---
 
@@ -420,7 +405,7 @@ For complete Level 1 SBOM audits, Invariant Cross-Reference Matrix, and full lic
 `compare-race` is maintained under strict vulnerability disclosure policies:
 - **Zero-Egress & Local Execution:** Evaluates prompts entirely on local machines.
 - **Process Isolation:** Protects working directories via `lane_workdir` sandboxing.
-- **Dual Response SLA:** 48-hour acknowledgment and 5-business-day triage commitment.
+- **Dual Response SLA:** 48-hour acknowledgment and 5-business-day triage goal.
 
 For reporting security vulnerabilities and reviewing contact details, see [`SECURITY.md`](SECURITY.md).
 

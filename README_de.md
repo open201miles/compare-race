@@ -4,17 +4,11 @@
 # compare-race
 
 [![Version](https://img.shields.io/badge/version-0.7.2-blue.svg)](pyproject.toml)
-[![Verified: 2026-10-04](https://img.shields.io/badge/verified-2026--10--04-brightgreen.svg)](CHANGELOG.md)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/tests-69%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Plattform](https://img.shields.io/badge/plattform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
 [![Code-Stil: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
-[![Privatsphäre: 100% Zero-Egress](https://img.shields.io/badge/privatsph%C3%A4re-100%25%20Zero--Egress-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Sicherheit: RunAsInvoker](https://img.shields.io/badge/sicherheit-RunAsInvoker-blue.svg)](SECURITY.md)
-[![Sicherheits-SLA](https://img.shields.io/badge/security-48h%20SLA%20%7C%205d%20triage-blue.svg)](SECURITY.md)
-[![Drittanbieter: Geprüft](https://img.shields.io/badge/drittanbieter-gepr%C3%BCft%20%7C%20100%25%20permissiv-green.svg)](THIRD_PARTY_LICENSES.md)
 [![Marketing Log](https://img.shields.io/badge/marketing-aktiv%20%7C%20protokolliert-orange.svg)](MARKETING-LOG.txt)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-green.svg)](LICENSE)
 [![Organisation: ellmos-ai](https://img.shields.io/badge/org-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
@@ -34,7 +28,7 @@
 2. [Visuelle Architektur-Topologie & Entkoppelte Schichten](#systemarchitektur)
 3. [End-to-End Renn-Lebenszyklus & Starter-Judge](#end-to-end-renn-lebenszyklus)
 4. [Zielgruppen & High-Intent Suchanfragen](#zielgruppen--suchanfragen)
-5. [Vergleichsmatrix gegenüber Alternativen](#vergleichsmatrix--alternativen)
+5. [Eigenschaften im Überblick](#vergleichsmatrix--alternativen)
 6. [Governance- & Laufzeit-Invarianten](#governance---laufzeit-invarianten)
 7. [Race-, Twin- & Olympiaden-Modi](#race--twin---olympiaden-modi)
 8. [Kantische Vernunft Olympiade](#kantische-vernunft-olympiade)
@@ -236,32 +230,23 @@ sequenceDiagram
   - *Bedarf:* 100% Offline-Prüfung, null Datenabfluss (Zero-Egress), permissive Lizenzen, unprivilegierte Prozessausführung und garantierte Vertraulichkeit.
   - *Lösung:* 100% Local-First / Zero-Egress (`INV-LOCAL-01`), unprivilegierter `RunAsInvoker`-Betrieb (`INV-SEC-02`), 100% permissive Abhängigkeiten (MIT / PSFL-2.0 auditiert in `THIRD_PARTY_LICENSES.md`), duale Sicherheits-Reaktions-SLAs (48h Erstquittung, 5 Tage Triage).
 
-### High-Intent Suchanfragen (Zweisprachig EN & DE)
-
-| Suchfokus | Deutsche (DE) Suchbegriffe | Englische (EN) Keywords |
-|:---|:---|:---|
-| **Benchmarking & Rennen** | `LLM Modellvergleich Benchmark Python`, `gleicher Prompt mehrere Modelle`, `Stoppuhr und echtes Rennen fuer Sprachmodelle` | `llm race benchmark python`, `same prompt multi model comparison`, `head to head llm stopwatch` |
-| **Schiedsrichter & Rubriken** | `LLM Schiedsrichter Evaluierung`, `Evidenzbewusste LLM Schiedsrichterpruefung`, `qualitative Beurteilung Sprachmodelle` | `llm judge evaluation rubric`, `evidence-aware llm judge refusal`, `multi-dimensional llm scoring` |
-| **Kausaler Twin & Olympiade** | `Twin-Modus Promptvergleich kausal`, `Kantische Vernunft Olympiade`, `systematische Prompt-Variation` | `twin prompt comparison causal evaluation`, `kantian reason llm olympiad`, `prompt engineering ablation` |
-| **Datenschutz & Sicherheit** | `lokales Modell-Benchmarking Zero-Egress`, `offline Sprachmodell Evaluierung`, `unbevollmaechtigter Benchmark-Lauf` | `local-first model benchmark zero-egress`, `offline llm evaluation tool`, `runasinvoker python benchmark` |
-
 ---
 
 <a id="vergleichsmatrix--alternativen"></a><a id="comparative-matrix-vs-alternatives"></a>
-## 5. Vergleichsmatrix gegenüber Alternativen
+## 5. Eigenschaften im Überblick
 
-| Technische Dimension | Invarianten-Bezug | compare-race | LMSYS Chatbot Arena | lm-evaluation-harness | Ad-Hoc Python-Skripte |
-|:---|:---|:---|:---|:---|:---|
-| **Ausführungs-Datenschutz** | `INV-LOCAL-01` | **100% Local-First / Zero-Egress** | Cloud-API / Öffentliches Web | Lokale API-Aufrufe | Ad-hoc / Ungeprüft |
-| **Prozessprivilegien** | `INV-SEC-02` | **Unprivilegierter RunAsInvoker** | Cloud Hosted | Unprivilegiert | Meist ungeprüft |
-| **Kausale Zuschreibung** | `INV-AXIS-03` | **Strikte 6-Achsen-Disziplin** | Vermischte Aggregatwerte | Starre Metrik-Scores | Vermischte Achsen |
-| **Evidenzprüfung** | `INV-JUDGE-04` | **Fail-Closed Zulassung / Verweigerung** | Intransparente Logs | Nicht anwendbar | Keine / Ad-hoc |
-| **Arbeitsbereich-Isolation** | `INV-ISOL-05` | **Dedizierte `lane_workdir` Sandbox** | Container-Cloud | In-Prozess-Ausführung | Kollision des Verzeichnisses |
-| **Fehlertransparenz** | `INV-FAIL-06` | **Explizite `ok: false` Protokollierung** | Versteckte Timeouts | Stille Wiederholung | Unbehandelte Exceptions |
-| **Testbündelung** | `INV-BUNDLE-07` | **Olympiade (Zählen, nicht schließen)** | Nicht anwendbar | Feste Task-Suites | Nicht unterstützt |
-| **Geschwister-Integration** | `INV-INTEROP-08` | **Native `ellmos-ai` Adapter** | Proprietäre Plattform | Standalone-Framework | Fragiler Klebecode |
-| **Lizenz-Transparenz** | `INV-LIC-09` | **100% Permissiv (MIT / PSFL-2.0)** | Proprietär / Web-Plattform | Apache-2.0 | Lizenzlos |
-| **Sicherheits-SLA** | `INV-SLA-10` | **48h Quittung / 5 Werktage Triage** | Cloud ToS | Community Best-Effort | Keine |
+| Technische Dimension | Invarianten-Bezug | compare-race |
+|:---|:---|:---|
+| **Ausführungs-Datenschutz** | `INV-LOCAL-01` | **100% Local-First / Zero-Egress** |
+| **Prozessprivilegien** | `INV-SEC-02` | **Unprivilegierter RunAsInvoker** |
+| **Kausale Zuschreibung** | `INV-AXIS-03` | **Strikte 6-Achsen-Disziplin** |
+| **Evidenzprüfung** | `INV-JUDGE-04` | **Fail-Closed Zulassung / Verweigerung** |
+| **Arbeitsbereich-Isolation** | `INV-ISOL-05` | **Dedizierte `lane_workdir` Sandbox** |
+| **Fehlertransparenz** | `INV-FAIL-06` | **Explizite `ok: false` Protokollierung** |
+| **Testbündelung** | `INV-BUNDLE-07` | **Olympiade (Zählen, nicht schließen)** |
+| **Geschwister-Integration** | `INV-INTEROP-08` | **Native `ellmos-ai` Adapter** |
+| **Lizenz-Transparenz** | `INV-LIC-09` | **100% Permissiv (MIT / PSFL-2.0)** |
+| **Sicherheits-SLA** | `INV-SLA-10` | **48h Quittung / 5 Werktage Triage** |
 
 ---
 
@@ -281,7 +266,7 @@ sequenceDiagram
 | `INV-BUNDLE-07` | **Deskriptive Olympiaden-Trennung** | Disziplinübergreifende Tests bleiben deskriptiv: "Zählen, nicht schließen" | Olympiaden-Aggregator zählt Medaillen ohne unzulässige Kausalschlüsse |
 | `INV-INTEROP-08` | **Geschwister-Ökosystem-Kompatibilität** | Native Interoperabilität mit der `ellmos-ai`- und `open-bricks`-Familie | Steckbare Adapter für `coma`, `clutch`, `swarm-ai`, `marblerun` |
 | `INV-LIC-09` | **100% Permissiver geprüfter Stack** | 100% freie, permissive Open-Source-Lizenzen (MIT, PSFL-2.0) | Geprüftes Lizenzinventar in `THIRD_PARTY_LICENSES.md` |
-| `INV-SLA-10` | **Kryptographische Parität & Sicherheits-SLA** | Vertragstests und zweistufige Sicherheitsreaktionszeiten | 48 Stunden Reaktionszeit, 5 Werktage Triage-Zusage in `SECURITY.md` |
+| `INV-SLA-10` | **Kryptographische Parität & Sicherheits-SLA** | Vertragstests und zweistufige Sicherheitsreaktionszeiten | 48 Stunden Reaktionszeit, 5 Werktage Triage-Zielfrist in `SECURITY.md` |
 
 ---
 
@@ -420,7 +405,7 @@ Vollständige Level 1 SBOM-Audits, die Invarianten-Matrix und Lizenztexte finden
 `compare-race` unterliegt verbindlichen Sicherheitsstandards:
 - **Zero-Egress & Lokale Ausführung:** Alle Bewertungen verbleiben auf dem lokalen System.
 - **Prozessisolation:** Schutz lokaler Verzeichnisse über `lane_workdir` Sandboxing.
-- **Zweistufige Reaktions-SLA:** 48 Stunden Eingangsbestätigung und 5 Werktage Triage-Zusage.
+- **Zweistufige Reaktions-SLA:** 48 Stunden Eingangsbestätigung und 5 Werktage Triage-Zielfrist.
 
 Zur Meldung von Sicherheitslücken siehe [`SECURITY.md`](SECURITY.md).
 
