@@ -27,7 +27,7 @@
 1. [Executive Summary & Core Identity](#core-concept--identity)
 2. [Visual Architecture Topology & Decoupled Layers](#system-architecture)
 3. [End-to-End Race Execution & Starter-Judge Lifecycle](#end-to-end-race-lifecycle)
-4. [Target Personas & High-Intent SEO Queries](#target-personas--discoverability-queries)
+4. [Target Personas](#target-personas--discoverability-queries)
 5. [At a glance](#comparative-matrix--alternatives)
 6. [Governance & Runtime Invariants Matrix](#governance--runtime-invariants-matrix)
 7. [Race, Twin & Olympiad Modes](#race-twin--olympiad-modes)
@@ -213,7 +213,8 @@ sequenceDiagram
 ---
 
 <a id="target-personas--discoverability-queries"></a><a id="target-personas--discoverability"></a>
-## 4. Target Personas & High-Intent SEO Queries
+<a id="4-target-personas--high-intent-seo-queries"></a>
+## 4. Target Personas
 
 `compare-race` serves four primary developer and researcher archetypes:
 

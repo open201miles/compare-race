@@ -74,7 +74,7 @@ Wenn Sie eine Sicherheitslücke entdecken, melden Sie diese bitte vertraulich:
 
 Derzeit gibt es kein überwachtes Security-Postfach; bitte nicht per E-Mail melden.
 
-**Reaktionsziele** (Bemühenszusagen der Maintainer, keine vertragliche Garantie):
+**Reaktionsziele** (Bemühensziele der Maintainer, keine vertragliche Garantie):
 - **Eingangsbestätigung:** Innerhalb von 48 Stunden.
 - **Ersteinschätzung (Triage):** Innerhalb von 5 Werktagen.
 - **Behebung:** Nach erfolgreicher Verifikation in der Testsuite.

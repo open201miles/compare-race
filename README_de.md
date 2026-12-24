@@ -27,7 +27,7 @@
 1. [Kernkonzept & Identität](#kernkonzept--identität)
 2. [Visuelle Architektur-Topologie & Entkoppelte Schichten](#systemarchitektur)
 3. [End-to-End Renn-Lebenszyklus & Starter-Judge](#end-to-end-renn-lebenszyklus)
-4. [Zielgruppen & High-Intent Suchanfragen](#zielgruppen--suchanfragen)
+4. [Zielgruppen](#zielgruppen--suchanfragen)
 5. [Eigenschaften im Überblick](#vergleichsmatrix--alternativen)
 6. [Governance- & Laufzeit-Invarianten](#governance---laufzeit-invarianten)
 7. [Race-, Twin- & Olympiaden-Modi](#race--twin---olympiaden-modi)
@@ -213,7 +213,8 @@ sequenceDiagram
 ---
 
 <a id="zielgruppen--suchanfragen"></a><a id="target-personas--discoverability"></a>
-## 4. Zielgruppen & High-Intent Suchanfragen
+<a id="4-zielgruppen--high-intent-suchanfragen"></a>
+## 4. Zielgruppen
 
 `compare-race` bedient vier zentrale Entwickler- und Forscher-Archetypen:
 
